@@ -1,0 +1,5 @@
+{
+  "name": "Data Minimization Challenge",
+  "description": "A Mission Impossible themed interactive challenge to prune a database of unnecessary personal information.",
+  "requestFramePermissions": []
+}
